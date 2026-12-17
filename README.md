@@ -1,38 +1,40 @@
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?multiline=true&width=500&lines=Frontend+Developer.++++++++++)](https://git.io/typing-svg)
+<h1 align="center">Hey, I'm Kaustubh! 👋</h1>
 
-<h2 align="center">Hi there 👋, I'm Kaustubh!</h2>
+<p align="center">Welcome to my little product laboratory.</p>
 
-<a href="https://twitter.com/KaustubhMishal" target="blank">Twitter: <img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/twitter.svg" alt="Medium" height="30" width="40" /></a>
+<p align="center">
+  <img src="./product-building-factory.svg" alt="The Product Building Factory: empathy, psychology and curiosity help identify a problem worth solving; hypotheses, engineering and AI help build a solution; measuring outcomes reveals whether to create value or iterate." width="600" />
+</p>
 
-<h2>🏆 Github Profile Trophy</h2>
-<img width=800 src="https://github-profile-trophy.vercel.app/?username=kmishal&column=9&theme=gruvbox&no-frame=true"/>
+> I think in human behaviour.  
+> I build in technology.  
+> I measure in outcomes.
 
-![Kaustubh GitHub stats](https://github-readme-stats.vercel.app/api?username=kmishal&show_icons=true&theme=onedark&count_private=true)
+## A little about me
 
+I got into coding because I believed technology was a way to solve people's problems.
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=kmishal&layout=compact)
+But building products made me realise that just because something works doesn't necessarily mean it's useful.
 
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=kmishal&theme=neon-palenight&hide_border=true)
+That curiosity led me to psychology and eventually product management, where I could explore why people behave the way they do, experiment with ideas and measure whether they actually create value.
 
-## Repos
+## Currently curious about
 
-[![Gold Web scraper](https://github-readme-stats.vercel.app/api/pin/?username=kmishal&repo=gold_webscraper&show_owner=true)](https://github.com/kmishal/gold_webscraper)
+- 🧠 **Human behaviour:** Why people do what they do, and how products influence their decisions.
+- 🤖 **AI & agentic systems:** Exploring agents, RAG, model evaluations and building AI that is genuinely useful.
+- 🧪 **Product experimentation:** Turning assumptions into hypotheses, and hypotheses into things we can learn from.
+- 📈 **Business & product outcomes:** Understanding whether the things we build create value for users and businesses.
 
-[![Dictionary Chrome Extension](https://github-readme-stats.vercel.app/api/pin/?username=kmishal&repo=dictionary-extension&show_owner=true)](https://github.com/kmishal/dictionary-ext)
+## Questions I keep coming back to
 
+- Are we building what users need, or what makes our dashboards look good?
+- As building becomes easier, what makes a product worth building?
+- How do we make AI more useful, not just more impressive?
 
-**Languages and Tools:**  
+## When I'm not building...
 
-<!-- <code><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bash/bash-original.svg" alt="bash" width="40" height="40"/></code> -->
-<code><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/></code>
-<code><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/></code>
-<code><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/></code>
-<!-- <code><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/jupyter/jupyter-original-wordmark.svg" alt="Jupyter" width="40" height="40"/></code> -->
-<!-- <code><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/></code> -->
-<code><img height="40" src="https://raw.githubusercontent.com/shinokada/shinokada/master/assets/python.png"></code>
-<code><img height="40" src="https://raw.githubusercontent.com/shinokada/shinokada/master/assets/javascript.png"></code>
-<!-- <code><img height="40" src="https://raw.githubusercontent.com/shinokada/shinokada/master/assets/php.png"></code> -->
-<code><img height="40" src="https://raw.githubusercontent.com/shinokada/shinokada/master/assets/visual-studio-code.png"></code>
-<!-- <code><img height="40" src="https://raw.githubusercontent.com/shinokada/shinokada/master/assets/vim.png"></code>   -->
+You'll find me running, exploring the underwater world as a certified scuba diver, or writing about curiosity, human behaviour and products through **The Why Behind**.
 
-![](https://komarev.com/ghpvc/?username=kmishal)
+---
+
+<p align="center"><em>Forever a student of people, products and the occasional unexpected outcome.</em></p>

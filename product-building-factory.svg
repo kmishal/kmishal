@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 630" width="720" height="945" role="img" aria-labelledby="title desc">
+  <title id="title">The Product Building Factory</title>
+  <desc id="desc">Empathy, psychology and curiosity help identify a problem worth solving. Hypotheses, engineering, Codex and Claude help create a solution. Measurement reveals whether user and business value was created, or whether to return to the drawing board.</desc>
+  <defs>
+    <pattern id="dots" width="15" height="15" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".65" fill="#8a795a" opacity=".20"/></pattern>
+    <marker id="arrow" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0L6 3L0 6" fill="#8b725d"/></marker>
+  </defs>
+  <rect width="480" height="630" rx="13" fill="#f7eedc"/>
+  <text x="240" y="35" text-anchor="middle" font-family="Georgia,serif" font-size="24" font-weight="bold" fill="#403a30">The Product Building Factory</text>
+  <text x="240" y="54" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#82715a">Turning curiosity into something useful. Hopefully.</text>
+  <g transform="translate(10 65)">
+    <rect x="7" y="5" width="446" height="540" rx="6" fill="url(#dots)"/>
+    <g font-family="Arial,Helvetica,sans-serif">
+      <g stroke="#66594b" stroke-width="1.6" stroke-linejoin="round">
+        <path d="M37 37 Q30 40 30 48 L30 99 Q30 113 42 113 H132 Q144 113 144 99 V48 Q144 37 133 37 Z" fill="#edb4a2"/>
+        <rect x="38" y="27" width="99" height="14" rx="4" fill="#d9917d"/>
+        <path d="M181 37 Q174 40 174 48 V99 Q174 113 186 113 H276 Q288 113 288 99 V48 Q288 37 277 37 Z" fill="#b4d4ce"/>
+        <rect x="182" y="27" width="99" height="14" rx="4" fill="#81b2a8"/>
+        <path d="M325 37 Q318 40 318 48 V99 Q318 113 330 113 H420 Q432 113 432 99 V48 Q432 37 421 37 Z" fill="#e8cc82"/>
+        <rect x="326" y="27" width="99" height="14" rx="4" fill="#d8ad57"/>
+        <path d="M87 113V136 Q87 145 98 145H220M231 113V169M375 113V136Q375 145 364 145H242" fill="none" stroke="#8c806a" stroke-width="5" stroke-linecap="round"/>
+        <path d="M87 113V136 Q87 145 98 145H220M231 113V169M375 113V136Q375 145 364 145H242" fill="none" stroke="#d7c9ab" stroke-width="2" stroke-linecap="round"/>
+      </g>
+      <g stroke="#66594b" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M87 74 C83 69 74 65 76 60 C78 54 84 56 87 60 C90 56 96 54 98 60 C100 65 91 69 87 74Z" fill="#f8d7cd"/>
+        <path d="M231 74V54 M231 57C226 51 220 54 220 59C215 61 216 68 221 69C221 74 227 76 231 72 M231 57C236 51 242 54 242 59C247 61 246 68 241 69C241 74 235 76 231 72 M221 61L225 63M241 61L237 63" fill="none"/>
+        <path d="M375 53L378 62L387 65L378 68L375 77L372 68L363 65L372 62Z" fill="#fff3cc"/>
+        <path d="M391 50V57M387.5 53.5H394.5" fill="none"/>
+      </g>
+      <g text-anchor="middle" font-size="13" fill="#403b31" font-weight="600">
+        <text x="87" y="91">Empathy</text>
+        <text x="231" y="91">Psychology</text>
+        <text x="375" y="91">Curiosity</text>
+      </g>
+      <rect x="81" y="170" width="298" height="58" rx="9" fill="#dfc4a2" stroke="#66594b" stroke-width="1.6"/>
+      <rect x="91" y="178" width="278" height="38" rx="5" fill="#f7e9ce" stroke="#a99170"/>
+      <text x="230" y="193" text-anchor="middle" font-weight="700" font-size="14" fill="#44392e">Find a problem worth solving</text>
+      <text x="230" y="209" text-anchor="middle" font-size="11" fill="#827058">Not everything needs an app.</text>
+      <path d="M230 228V246" stroke="#8b725d" stroke-width="3" marker-end="url(#arrow)"/>
+      <rect x="23" y="252" width="414" height="100" rx="10" fill="#d0dccc" stroke="#657365" stroke-width="1.6"/>
+      <path d="M27 263H433" stroke="#a0b3a1" stroke-width="2"/>
+      <rect x="49" y="267" width="112" height="50" rx="5" fill="#f2e5c7" stroke="#746e5b"/>
+      <rect x="174" y="267" width="112" height="50" rx="5" fill="#e3c9ba" stroke="#746e5b"/>
+      <rect x="299" y="267" width="112" height="50" rx="5" fill="#d4cce3" stroke="#746e5b"/>
+      <g fill="none" stroke="#66594b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M101 288V284C94 279 101 271 105 273C109 271 116 279 109 284V288M101 292H109M103 295H107"/>
+        <path d="M223 277L217 283L223 289M237 277L243 283L237 289M231 276L228 290"/>
+        <path d="M355 273L358 280L365 283L358 286L355 293L352 286L345 283L352 280Z" fill="#f8ecff"/>
+      </g>
+      <g text-anchor="middle" font-size="11.5" font-weight="600" fill="#44392e">
+        <text x="105" y="306">Hypotheses</text>
+        <text x="230" y="306">Engineering</text>
+        <text x="355" y="306" font-size="10.5">Codex + Claude</text>
+      </g>
+      <rect x="36" y="325" width="388" height="16" rx="8" fill="#ecdfbc" stroke="#746e5b"/>
+      <g fill="#95856d" stroke="#6f6250"><circle cx="49" cy="333" r="6"/><circle cx="89" cy="333" r="6"/><circle cx="129" cy="333" r="6"/><circle cx="169" cy="333" r="6"/><circle cx="209" cy="333" r="6"/><circle cx="249" cy="333" r="6"/><circle cx="289" cy="333" r="6"/><circle cx="329" cy="333" r="6"/><circle cx="369" cy="333" r="6"/><circle cx="411" cy="333" r="6"/></g>
+      <path d="M230 352V368" stroke="#8b725d" stroke-width="2.5" marker-end="url(#arrow)"/>
+      <rect x="87" y="373" width="286" height="58" rx="8" fill="#ebd4a6" stroke="#66594b" stroke-width="1.6"/>
+      <text x="230" y="396" text-anchor="middle" font-size="14" font-weight="700" fill="#44392e">Measure what matters</text>
+      <text x="230" y="414" text-anchor="middle" font-size="11" fill="#827058">Did we actually solve the problem?</text>
+      <path d="M230 431V445H112V457M230 445H348V457" fill="none" stroke="#8b725d" stroke-width="1.8" marker-end="url(#arrow)"/>
+      <rect x="22" y="459" width="180" height="57" rx="9" fill="#bdd5b6" stroke="#668168" stroke-width="1.5"/>
+      <text x="112" y="480" text-anchor="middle" font-size="13" font-weight="700" fill="#3c5440">Value created!</text>
+      <text x="112" y="497" text-anchor="middle" font-size="10" fill="#526651">For users and the business.</text>
+      <rect x="258" y="459" width="180" height="57" rx="9" fill="#edc0a8" stroke="#af846e" stroke-width="1.5"/>
+      <text x="348" y="480" text-anchor="middle" font-size="13" font-weight="700" fill="#734a3c">Well, I was wrong.</text>
+      <text x="348" y="497" text-anchor="middle" font-size="10" fill="#875d4a">Back to the drawing board.</text>
+      <path d="M438 487H449V199H384" fill="none" stroke="#ad7960" stroke-width="1.8" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+      <text x="230" y="542" text-anchor="middle" font-family="Georgia,serif" font-style="italic" font-size="12" fill="#776953">Still a work in progress. Just like me.</text>
+    </g>
+  </g>
+</svg>
