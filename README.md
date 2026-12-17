@@ -33,7 +33,7 @@ That curiosity led me to psychology and eventually product management, where I c
 
 ## When I'm not building...
 
-You'll find me running, exploring the underwater world as a certified scuba diver, or writing about curiosity, human behaviour and products through **The Why Behind**.
+You'll find me running, exploring the underwater world as a certified scuba diver, or writing about curiosity, human behaviour and products through **[The Why Behind](https://kaustubhmishal.substack.com/)**.
 
 ---
 
